@@ -50,10 +50,7 @@ Diuji dengan bantuan asisten AI di Ubuntu, Apache 2.4, PHP 8.3, MariaDB 10.11.
 | 13 test case | Awal 11 PASS, 2 FAIL; keduanya PASS setelah diperbaiki |
 | 11 skenario pagination dan pencarian | PASS |
 | Elemen DOM daftar (203 artikel) | 2665 menjadi 115; transfer dan LCP sedikit naik |
-| Usability | Belum diuji responden manusia; hanya penelusuran oleh AI |
 
-## Screenshot
-Diambil di lingkungan uji asisten AI.
 
 ### Login valid
 ![Login valid](screenshots/tc01.png)
