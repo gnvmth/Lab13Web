@@ -1,0 +1,52 @@
+* { box-sizing: border-box; }
+body { margin: 0; font-family: Arial, Helvetica, sans-serif; color: #222; background: #f3f5f9; }
+header { background: #1f3a68; color: #fff; padding: 14px 24px; }
+header h1 { margin: 0; font-size: 22px; }
+.layout { width: 100%; padding: 20px 24px; overflow: hidden; }
+nav { float: left; width: 200px; background: #fff; border: 1px solid #d8dde8; border-radius: 6px; padding: 12px; }
+nav h3 { margin: 0 0 8px; font-size: 13px; text-transform: uppercase; color: #7a859b; }
+nav a { display: block; padding: 8px 10px; color: #1f3a68; text-decoration: none; border-radius: 4px; }
+nav a:hover, nav a.active { background: #e4ebf8; font-weight: bold; }
+main { margin-left: 224px; background: #fff; border: 1px solid #d8dde8; border-radius: 6px; padding: 20px 24px; min-height: 320px; }
+main h2 { margin-top: 0; color: #1f3a68; }
+footer { text-align: center; color: #7a859b; font-size: 13px; padding: 14px; }
+.clear { clear: both; }
+table { border-collapse: collapse; }
+table.data { width: 100%; }
+table.data th { background: #1f3a68; color: #fff; text-align: left; padding: 8px 10px; }
+table.data td { border-bottom: 1px solid #e3e7ef; padding: 8px 10px; vertical-align: top; }
+table.data tr:nth-child(even) td { background: #f8f9fc; }
+.form-table td { padding: 6px 8px; vertical-align: top; }
+.form-table td.lbl { width: 160px; font-weight: bold; }
+input[type=text], input[type=email], input[type=password], input[type=date], input[type=number], select, textarea {
+  width: 340px; padding: 7px; border: 1px solid #b9c2d3; border-radius: 4px; font-size: 14px; font-family: inherit; }
+label.opt { margin-right: 12px; font-weight: normal; }
+button, .btn { background: #1f3a68; color: #fff; border: 0; padding: 8px 16px; border-radius: 4px; cursor: pointer; text-decoration: none; font-size: 14px; display: inline-block; }
+.btn-warn { background: #c78a00; } .btn-danger { background: #b3261e; } .btn-small { padding: 4px 10px; font-size: 13px; }
+.req { color: #b3261e; }
+.error { color: #b3261e; font-size: 13px; margin-top: 4px; }
+.alert { padding: 10px 14px; border-radius: 4px; margin-bottom: 14px; }
+.alert-success { background: #e3f6e8; border: 1px solid #8fd1a1; color: #1d5b30; }
+.alert-error { background: #fde7e6; border: 1px solid #e59b97; color: #8b1c15; }
+.badge { padding: 2px 8px; border-radius: 10px; font-size: 12px; background: #e4ebf8; }
+.badge-publish { background: #e3f6e8; color: #1d5b30; } .badge-draft { background: #fff1d6; color: #7a5200; }
+form.inline { display: inline; }
+table.data td:last-child { white-space: nowrap; }
+
+/* Praktikum 12: halaman demo REST API */
+.api-item { border: 1px solid #d8dde8; border-radius: 6px; padding: 10px 16px; margin-bottom: 12px; background: #fafbfe; }
+.api-item h3 { margin: 4px 0; color: #1f3a68; }
+.api-meta { margin: 2px 0 8px; font-size: 13px; color: #7a859b; }
+.api-actions { margin-top: 8px; }
+.api-actions button { margin-right: 6px; }
+.api-form textarea { width: 100%; max-width: 500px; }
+[hidden] { display: none !important; }
+button:disabled { opacity: .45; cursor: default; }
+
+/* Praktikum 13: tata letak layar sempit */
+@media (max-width: 700px) {
+  .layout { padding: 12px; }
+  nav { float: none; width: auto; margin-bottom: 12px; }
+  main { margin-left: 0; padding: 14px; }
+  input[type=text], input[type=email], input[type=password], select, textarea { width: 100%; }
+}
